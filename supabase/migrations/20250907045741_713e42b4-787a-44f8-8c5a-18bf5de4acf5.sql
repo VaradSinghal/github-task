@@ -1,0 +1,22 @@
+-- Insert sample products for existing user
+INSERT INTO public.products (name, description, category, price, quantity, user_id) VALUES
+('MacBook Pro 16"', 'High-performance laptop with M2 Pro chip', 'Electronics', 2499.99, 5, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('iPhone 14 Pro', 'Latest iPhone with advanced camera system', 'Electronics', 1099.99, 12, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Nike Air Max 270', 'Comfortable running shoes with air cushioning', 'Footwear', 149.99, 25, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Levi''s 501 Jeans', 'Classic straight-leg denim jeans', 'Clothing', 89.99, 18, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Samsung 55" 4K TV', 'Ultra HD Smart TV with HDR support', 'Electronics', 799.99, 8, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Kindle Paperwhite', 'Waterproof e-reader with 6.8" display', 'Electronics', 139.99, 15, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Adidas Ultraboost 22', 'Premium running shoes with boost technology', 'Footwear', 189.99, 20, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Sony WH-1000XM4', 'Wireless noise-canceling headphones', 'Electronics', 349.99, 10, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('The North Face Jacket', 'Waterproof hiking jacket for outdoor activities', 'Clothing', 299.99, 7, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('iPad Air', 'Powerful tablet with M1 chip and 10.9" display', 'Electronics', 599.99, 9, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Instant Pot Duo', '7-in-1 electric pressure cooker', 'Kitchen', 99.99, 22, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('KitchenAid Stand Mixer', 'Professional 5-quart stand mixer', 'Kitchen', 449.99, 6, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Dyson V15 Vacuum', 'Cordless vacuum with laser dust detection', 'Home', 749.99, 4, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Fitbit Charge 5', 'Advanced fitness tracker with GPS', 'Electronics', 179.99, 14, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Yeti Rambler Tumbler', 'Insulated stainless steel tumbler', 'Outdoor', 39.99, 30, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Canon EOS R5', 'Professional mirrorless camera with 45MP sensor', 'Electronics', 3899.99, 2, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('AirPods Pro', 'Wireless earbuds with active noise cancellation', 'Electronics', 249.99, 16, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Patagonia Down Jacket', 'Lightweight down jacket for cold weather', 'Clothing', 229.99, 11, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Hydroflask Water Bottle', 'Vacuum insulated stainless steel bottle', 'Outdoor', 44.99, 35, '92e0672d-6d68-4070-bbc5-e2237c6781e0'),
+('Allbirds Tree Runners', 'Sustainable sneakers made from eucalyptus tree fiber', 'Footwear', 98.99, 19, '92e0672d-6d68-4070-bbc5-e2237c6781e0');
